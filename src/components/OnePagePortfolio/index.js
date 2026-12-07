@@ -6,7 +6,7 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 import AnimatedLetters from '../AnimatedLetters';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faAws, faDocker, faGitAlt, faGithub, faLinkedin, faMedium, faReact, faPython, faLinux } from '@fortawesome/free-brands-svg-icons'; 
-import { faBookOpen, faCalendarAlt, faCalendarCheck, faCode, faDatabase,faEnvelope, faBuilding, faExternalLinkAlt, faGraduationCap, faMapMarkerAlt, faTasks, faTools, faTrophy, faUsers, faArrowUp, faShieldAlt, faTerminal, faCloud} from '@fortawesome/free-solid-svg-icons';
+import { faBookOpen, faCalendarAlt, faCalendarCheck, faCode, faDatabase,faEnvelope, faBuilding, faExternalLinkAlt, faGraduationCap, faMapMarkerAlt, faTasks, faTools, faTrophy, faUsers, faArrowUp, faShieldAlt, faTerminal, faCloud, faMicrochip} from '@fortawesome/free-solid-svg-icons';
 import './index.scss';
 
 // Import all images
@@ -53,32 +53,41 @@ const OnePagePortfolio = () => {
     ];
 
     const projects = [ 
-        { title: "Non-Invasive Glucose Monitoring", description: "Final year project implementing Near-Infrared (NIR) technique for glucose monitoring with mobile app integration.", technologies: ["NIR Tech", "Mobile App", "Embedded"], github: "#!", live: "#!", images: [glucobalanceImage], type: "Hardware+Software" },
+        { title: "Non-Invasive Glucose Monitoring", description: "Final year project implementing Near-Infrared (NIR) technique for glucose monitoring with mobile app integration.", technologies: ["Publication","Funded", "NIR Tech", "Embedded"], github: "#!", live: "https://doi.org/10.36548/jei.2026.4.003", images: [glucobalanceImage], type: "Hardware+Software" },
+        { title: "Localization and Inclusive Design Guidelines", description: "Research project studying digital accessibility and usability barriers among diverse user groups.", technologies: ["Funded","Human-centric design", "Accessibility"], github: "#!", live: "", images: [hospitalManagementImage], type: "Hardware+Software" },
         { title: "Self-Checkout System in Library", description: "An innovative library management system using NFC technology for automated book checkout and return processes.", technologies: ["NFC", "Database", "IoT"], github: "https://github.com/Mandakini-S/Self-checkout-system-in-Library", live: "#!", images: [selfCheckoutImage], type: "IoT Project" },
         { title: "Hospital Management System", description: "Comprehensive database development for hospital management with patient records, appointment scheduling, and staff management.", technologies: ["MySQL", "System Design"], github: "https://github.com/Mandakini-S/Careconnect_hms", live: "#!", images: [hospitalManagementImage], type: "Database Project" }, 
     ];
     
     const skills = [
-        { name: "React.js", icon: faReact, category: "Frontend" },
-        { name: "Django", icon: faPython, category: "Backend" },
         { name: "C/C++", icon: faCode, category: "Programming" },
-        { name: "AWS", icon: faAws, category: "Cloud" },
-        { name: "Azure", icon: faCloud, category: "Cloud" },
         { name: "Linux", icon: faLinux, category: "DevOps" },
+        { name: "Python", icon: faPython, category: "Programming" },
+        { name: "Embedded Systems", icon: faMicrochip, category: "Hardware" },
         { name: "Bash Scripting", icon: faTerminal, category: "DevOps" },
         { name: "Docker", icon: faDocker, category: "DevOps" },
+        { name: "AWS", icon: faAws, category: "Cloud" },
+        { name: "Azure", icon: faCloud, category: "Cloud" },
         { name: "MySQL/PostgreSQL", icon: faDatabase, category: "Database" },
         { name: "Git/GitHub", icon: faGitAlt, category: "Tools" },
+        { name: "React.js", icon: faReact, category: "Frontend" },
+        { name: "Django", icon: faPython, category: "Backend" },
         { name: "Jira/ClickUp", icon: faTasks, category: "Project Management" },
     ];
     
-    const achievements = [{ title: "BIC Hackathon V 3.0 Winner", description: "Won with 'SubhaYatra' project, contributing to idea curation, data collection, and frontend development", icon: faTrophy, year: "2023" }, { title: "IOE Merit Scholarship", description: "Institute of Engineering, Tribhuvan University Merit Scholarship recipient (2021-2025)", icon: faGraduationCap, year: "2021-2025" }, { title: "Top 60 Consistent Learner", description: "Selected as one of top 60 learners in Leapfrog Technology's 60-day learning challenge", icon: faBookOpen, year: "2024" }];
+    const achievements = [
+        { title: "BIC Hackathon V 3.0 Winner", description: "Won with 'SubhaYatra' project, contributing to idea curation, data collection, and frontend development", icon: faTrophy, year: "2023" }, 
+        { title: "IOE Merit Scholarship", description: "Institute of Engineering, Tribhuvan University Merit Scholarship recipient", icon: faGraduationCap, year: "2021 - 2025" }, 
+        { title: "Merit Scholarship", description: "Angel’s Heart College (High-School)​ ", icon: faGraduationCap, year: "2018 - 2020" },
+        { title: "Top 60 Consistent Learner", description: "Selected as one of top 60 learners in Leapfrog Technology's 60-day learning challenge", icon: faBookOpen, year: "2024" }
+    ];
     
     const certificates = [
         { title: "AWS Certified Cloud Practitioner", description: "Successfully obtained AWS Cloud Practitioner certification (CLF-C02), validating foundational cloud knowledge.", issuer: "Amazon Web Services", year: "2025", icon: faAws },
         { title: "Cloud Computing Essentials (Learning Path)", description: "Completed a comprehensive learning path on cloud benefits, services, platforms, security, and careers.", issuer: "LinkedIn Learning", year: "2024", icon: faLinkedin },
         { title: "Hands-on Introduction to Linux Commands and Shell Scripting", description: "Completed coursework on Bash scripting, command-line utilities, and Linux environment management.", issuer: "Coursera", year: "2023", icon: faTerminal },
-        { title: "NCL Spring 2022 Team Game", description: "Participated in a team-based cybersecurity competition, applying skills in cryptography and network traffic analysis.", issuer: "Cyber Skyline", year: "2022", icon: faShieldAlt }
+        { title: "NCL Spring 2022 Team Game", description: "Participated in a team-based cybersecurity competition, applying skills in cryptography and network traffic analysis.", issuer: "Cyber Skyline", year: "2022", icon: faShieldAlt },
+        { title: "Registered General Engineer", description: "Officially an Electronics, Communication & Information Engineering.", issuer: "Nepal Engineering Council", year: "2025", icon: faGraduationCap }
     ];
 
     const events = [ 
@@ -171,8 +180,9 @@ const OnePagePortfolio = () => {
                                         <span className="merit">Merit Scholarship Recipient</span>
                                     </div>
                                     <div className="education-item">
-                                        <h4>HSEB (High School)</h4>
+                                        <h4>HSEB (High School) - Biology major with mathematics</h4>
                                         <p>Angel’s Heart College, Manamaiju, Kathmandu​ (2018-2020)</p>
+                                        <span className="merit">Merit Scholarship Recipient</span>
                                     </div>
                                 </div>
                             </div>
@@ -342,7 +352,7 @@ const OnePagePortfolio = () => {
                                 <p>I'm always excited to discuss new opportunities, collaborate on interesting projects, or simply chat about technology.</p>
                                 <div className="contact-details">
                                     <div className="contact-item"><FontAwesomeIcon icon={faEnvelope} /> <span>mandakinisapkota@gmail.com</span></div>
-                                    <div className="contact-item"><FontAwesomeIcon icon={faMapMarkerAlt} /> <span>Pokhara, Nepal</span></div>
+                                    <div className="contact-item"><FontAwesomeIcon icon={faMapMarkerAlt} /> <span>Nepal</span></div>
                                 </div>
                                 <div className="social-links">
                                     <a href="https://github.com/Mandakini-S" target="_blank" rel="noopener noreferrer" title="GitHub"><FontAwesomeIcon icon={faGithub} /></a>
@@ -376,7 +386,7 @@ const OnePagePortfolio = () => {
                 </section>
 
                 <footer className="site-footer">
-                    <p>Built by Mandakini · © 2025 Mandakini Sapkota. All rights reserved.</p>
+                    <p>Built by Er. Mandakini · © 2025 Mandakini Sapkota. All rights reserved.</p>
                 </footer>
 
                 {showScrollTop && (<button className="scroll-to-top" onClick={scrollToTop}><FontAwesomeIcon icon={faArrowUp} /></button>)}
