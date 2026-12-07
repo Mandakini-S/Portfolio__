@@ -20,7 +20,7 @@
 
 ## Development Status
 
-This website is currently under construction with ongoing improvements and feature additions.
+This website is currently live.
 
 Visit the live site at [mandakini.com.np](https://mandakini.com.np) to see the current progress.
 
