@@ -162,7 +162,7 @@ const OnePagePortfolio = () => {
                         <div className="section-header"><h2>About Me</h2></div>
                         <div className="about-content">
                             <div className="about-text">
-                                <p>I'm a recent Electronics & Communication graduate passionate about cloud computing, Linux, web development, and cybersecurity. As an AWS Certified Cloud Practitioner, I’ve explored real-world tech through hands-on projects with React, Django, and IoT, while also mentoring others in Git and frontend tools. I thrive on building, automating, and learning in collaborative environments—and I love sharing that journey with others.</p>
+                                <p>I'm a recent Electronics & Communication graduate passionate about applying sensing technologies, computation, and data-driven methods to understand and solve complex real-world problems. My work bridges hardware, software, and analytics, transforming data into actionable insights across scientific and engineering domains.</p>
                                 <div className="education-info">
                                     <h3><FontAwesomeIcon icon={faGraduationCap} /> Education</h3>
                                     <div className="education-item">
